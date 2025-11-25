@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+app:
+  aqicn:
+    base-url: "https://api.waqi.info"
+    token: "${AQICN_TOKEN:PUT_YOUR_TOKEN_HERE}"
+  seed-file: "/mnt/data/AQI (1).txt"
+
+cache:
+  maximum-size: 500
+  expire-seconds: 600
